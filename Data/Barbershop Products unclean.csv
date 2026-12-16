@@ -1,0 +1,151 @@
+id,name,cost,sell_price,manufacturer,type,perishable
+1,Proraso Classic Hold Pomade 2 oz,675,1675,Proraso,Pomade,false
+2,American Crew High Shine Pomade 2 oz,1100,2275,American Crew,Pomade,false
+3,Cantu Matte Finish Pomade 2 oz,2125,3425,Cantu,Pomade,false
+4,Suavecito Strong Hold Pomade 2 oz,2025,3075,Suavecito,Pomade,false
+5,SheaMoisture Water Based Pomade 2 oz,950,2225,SheaMoisture,Pomade,false
+6,Layrite Classic Hold Pomade 3 oz,1250,1625,Layrite,Pomade,false
+7,Murray’s High Shine Pomade 3 oz,600,1625,Murray’s,Pomade,false
+8,Reuzel Matte Finish Pomade 3 oz,2050,2825,Reuzel,Pomade,false
+9,Paul Mitchell Strong Hold Pomade 3 oz,1750,2550,Paul Mitchell,Pomade,false
+10,Uppercut Deluxe Water Based Pomade 3 oz,550,1875,Uppercut Deluxe,Pomade,false
+11,Layrite Matte Texture Hair Clay 2 oz,1825,3025,Layrite,Hair Clay,false
+12,Murray’s Firm Sculpt Hair Clay 2 oz,1825,2325,Murray’s,Hair Clay,false
+13,Reuzel Natural Finish Hair Clay 2 oz,1550,2050,Reuzel,Hair Clay,false
+14,Paul Mitchell Dry Finish Hair Clay 2 oz,900,1900,Paul Mitchell,Hair Clay,false
+15,Uppercut Deluxe Flexible Hold Hair Clay 2 oz,2000,2600,Uppercut Deluxe,Hair Clay,false
+16,Redken Matte Texture Hair Clay 3 oz,2175,3575,Redken,Hair Clay,false
+17,Baxter of California Firm Sculpt Hair Clay 3 oz,1775,2150,Baxter of California,Hair Clay,false
+18,Nioxin Natural Finish Hair Clay 3 oz,800,1250,Nioxin,Hair Clay,false
+19,Clubman Pinaud Dry Finish Hair Clay 3 oz,1925,2575,Clubman Pinaud,Hair Clay,false
+20,Johnny B. Flexible Hold Hair Clay 3 oz,1125,2250,Johnny B.,Hair Clay,false
+21,Redken Texture Control Hair Wax 2 oz,1675,2125,Redken,Hair Wax,false
+22,Baxter of California Strong Hold Hair Wax 2 oz,1600,1950,Baxter of California,Hair Wax,false
+23,Nioxin Low Shine Hair Wax 2 oz,575,1775,Nioxin,Hair Wax,false
+24,Clubman Pinaud Fiber Style Hair Wax 2 oz,600,1600,Clubman Pinaud,Hair Wax,false
+25,Johnny B. Natural Hold Hair Wax 2 oz,975,1725,Johnny B.,Hair Wax,false
+26,Proraso Texture Control Hair Wax 3 oz,1625,2125,Proraso,Hair Wax,false
+27,American Crew Strong Hold Hair Wax 3 oz,500,1350,American Crew,Hair Wax,false
+28,Cantu Low Shine Hair Wax 3 oz,950,1475,Cantu,Hair Wax,false
+29,Suavecito Fiber Style Hair Wax 3 oz,1800,2800,Suavecito,Hair Wax,false
+30,SheaMoisture Natural Hold Hair Wax 3 oz,1000,2000,SheaMoisture,Hair Wax,false
+31,Proraso Firm Hold Hair Gel 2 oz,1950,2950,Proraso,Hair Gel,true
+32,American Crew Wet Look Hair Gel 2 oz,1675,2825,American Crew,Hair Gel,true
+33,Cantu Flexible Hold Hair Gel 2 oz,1125,2275,Cantu,Hair Gel,true
+34,Suavecito Maximum Control Hair Gel 2 oz,450,850,Suavecito,Hair Gel,true
+35,SheaMoisture Alcohol Free Hair Gel 2 oz,1700,2250,SheaMoisture,Hair Gel,true
+36,Layrite Firm Hold Hair Gel 3 oz,1025,1675,Layrite,Hair Gel,true
+37,Murray’s Wet Look Hair Gel 3 oz,1375,2375,Murray’s,Hair Gel,true
+38,Reuzel Flexible Hold Hair Gel 3 oz,900,1775,Reuzel,Hair Gel,true
+39,Paul Mitchell Maximum Control Hair Gel 3 oz,1075,2350,Paul Mitchell,Hair Gel,true
+40,Uppercut Deluxe Alcohol Free Hair Gel 3 oz,2075,3300,Uppercut Deluxe,Hair Gel,true
+41,Layrite Daily Clean Shampoo 8 oz,1700,2425,Layrite,Shampoo,true
+42,Murray’s Clarifying Shampoo 8 oz,475,1600,Murray’s,Shampoo,true
+43,Reuzel Moisturizing Shampoo 12 oz,800,1375,Reuzel,Shampoo,true
+44,Paul Mitchell Scalp Care Shampoo 12 oz,1000,1300,Paul Mitchell,Shampoo,true
+45,Uppercut Deluxe Color Safe Shampoo 16 oz,1400,2050,Uppercut Deluxe,Shampoo,true
+46,Redken Daily Clean Shampoo 16 oz,2000,3050,Redken,Shampoo,true
+47,Baxter of California Clarifying Shampoo 10 oz,650,1350,Baxter of California,Shampoo,true
+48,Nioxin Moisturizing Shampoo 10 oz,875,1475,Nioxin,Shampoo,true
+49,Clubman Pinaud Scalp Care Shampoo 6 oz,1925,3025,Clubman Pinaud,Shampoo,true
+50,Johnny B. Color Safe Shampoo 6 oz,2025,3050,Johnny B.,Shampoo,true
+51,Redken Daily Hydration Conditioner 8 oz,825,1150,Redken,Conditioner,true
+52,Baxter of California Repair & Restore Conditioner 8 oz,1175,2400,Baxter of California,Conditioner,true
+53,Nioxin Leave-In Conditioner 12 oz,825,1300,Nioxin,Conditioner,true
+54,Clubman Pinaud Scalp Comfort Conditioner 12 oz,1025,2225,Clubman Pinaud,Conditioner,true
+55,Johnny B. Lightweight Conditioner 16 oz,1275,1775,Johnny B.,Conditioner,true
+56,Proraso Daily Hydration Conditioner 16 oz,1900,3125,Proraso,Conditioner,true
+57,American Crew Repair & Restore Conditioner 10 oz,1100,2050,American Crew,Conditioner,true
+58,Cantu Leave-In Conditioner 10 oz,1700,2125,Cantu,Conditioner,true
+59,Suavecito Scalp Comfort Conditioner 6 oz,675,1625,Suavecito,Conditioner,true
+60,SheaMoisture Lightweight Conditioner 6 oz,1200,2475,SheaMoisture,Conditioner,true
+61,Proraso Cedarwood Beard Oil 2 oz,1000,2375,Proraso,Beard Oil,true
+62,American Crew Unscented Beard Oil 2 oz,2175,3225,American Crew,Beard Oil,true
+63,Cantu Sandalwood Beard Oil 2 oz,1075,1700,Cantu,Beard Oil,true
+64,Suavecito Citrus Beard Oil 2 oz,2000,2600,Suavecito,Beard Oil,true
+65,SheaMoisture Argan Blend Beard Oil 2 oz,2125,2975,SheaMoisture,Beard Oil,true
+66,Layrite Cedarwood Beard Oil 3 oz,975,1375,Layrite,Beard Oil,true
+67,Murray’s Unscented Beard Oil 3 oz,1250,2525,Murray’s,Beard Oil,true
+68,Reuzel Sandalwood Beard Oil 3 oz,1375,2625,Reuzel,Beard Oil,true
+69,Paul Mitchell Citrus Beard Oil 3 oz,1000,2400,Paul Mitchell,Beard Oil,true
+70,Uppercut Deluxe Argan Blend Beard Oil 3 oz,900,1900,Uppercut Deluxe,Beard Oil,true
+71,Layrite Classic Beard Balm 2 oz,975,1600,Layrite,Beard Balm,true
+72,Murray’s Unscented Beard Balm 2 oz,1275,2600,Murray’s,Beard Balm,true
+73,Reuzel Cedarwood Beard Balm 2 oz,1900,3225,Reuzel,Beard Balm,true
+74,Paul Mitchell Strong Hold Beard Balm 2 oz,1750,2100,Paul Mitchell,Beard Balm,true
+75,Uppercut Deluxe Softening Beard Balm 2 oz,1575,2625,Uppercut Deluxe,Beard Balm,true
+76,Redken Classic Beard Balm 3 oz,2150,2925,Redken,Beard Balm,true
+77,Baxter of California Unscented Beard Balm 3 oz,475,1325,Baxter of California,Beard Balm,true
+78,Nioxin Cedarwood Beard Balm 3 oz,2150,2875,Nioxin,Beard Balm,true
+79,Clubman Pinaud Strong Hold Beard Balm 3 oz,2000,2625,Clubman Pinaud,Beard Balm,true
+80,Johnny B. Softening Beard Balm 3 oz,2175,3475,Johnny B.,Beard Balm,true
+81,Redken Classic Lather Shaving Cream 2 oz,1425,2575,Redken,Shaving Cream,true
+82,Baxter of California Sensitive Skin Shaving Cream 2 oz,2050,2650,Baxter of California,Shaving Cream,true
+83,Nioxin Cooling Shaving Cream 2 oz,1450,2025,Nioxin,Shaving Cream,true
+84,Clubman Pinaud Moisturizing Shaving Cream 2 oz,975,1950,Clubman Pinaud,Shaving Cream,true
+85,Johnny B. Unscented Shaving Cream 2 oz,2100,3150,Johnny B.,Shaving Cream,true
+86,Proraso Classic Lather Shaving Cream 3 oz,875,1800,Proraso,Shaving Cream,true
+87,American Crew Sensitive Skin Shaving Cream 3 oz,1900,2725,American Crew,Shaving Cream,true
+88,Cantu Cooling Shaving Cream 3 oz,1375,2150,Cantu,Shaving Cream,true
+89,Suavecito Moisturizing Shaving Cream 3 oz,2025,2550,Suavecito,Shaving Cream,true
+90,SheaMoisture Unscented Shaving Cream 3 oz,775,2050,SheaMoisture,Shaving Cream,true
+91,Proraso Classic Splash Aftershave 2 oz,575,1500,Proraso,Aftershave,true
+92,American Crew Cooling Balm Aftershave 2 oz,775,1175,American Crew,Aftershave,true
+93,Cantu Sensitive Skin Aftershave 2 oz,1475,1800,Cantu,Aftershave,true
+94,Suavecito Alcohol Free Aftershave 2 oz,600,900,Suavecito,Aftershave,true
+95,SheaMoisture Fresh Scent Aftershave 2 oz,1450,1950,SheaMoisture,Aftershave,true
+96,Layrite Classic Splash Aftershave 3 oz,850,1675,Layrite,Aftershave,true
+97,Murray’s Cooling Balm Aftershave 3 oz,1775,2500,Murray’s,Aftershave,true
+98,Reuzel Sensitive Skin Aftershave 3 oz,2025,2925,Reuzel,Aftershave,true
+99,Paul Mitchell Alcohol Free Aftershave 3 oz,1075,2475,Paul Mitchell,Aftershave,true
+100,Uppercut Deluxe Fresh Scent Aftershave 3 oz,1325,1875,Uppercut Deluxe,Aftershave,true
+101,Layrite Flexible Hold Hair Spray 8 oz,1000,1925,Layrite,Hair Spray,true
+102,Murray’s Strong Hold Hair Spray 8 oz,1900,3150,Murray’s,Hair Spray,true
+103,Reuzel Volume Boost Hair Spray 12 oz,1025,1825,Reuzel,Hair Spray,true
+104,Paul Mitchell Humidity Control Hair Spray 12 oz,475,1150,Paul Mitchell,Hair Spray,true
+105,Uppercut Deluxe Quick Dry Hair Spray 16 oz,1775,2075,Uppercut Deluxe,Hair Spray,true
+106,Redken Flexible Hold Hair Spray 16 oz,1450,2550,Redken,Hair Spray,true
+107,Baxter of California Strong Hold Hair Spray 10 oz,850,1225,Baxter of California,Hair Spray,true
+108,Nioxin Volume Boost Hair Spray 10 oz,1125,1525,Nioxin,Hair Spray,true
+109,Clubman Pinaud Humidity Control Hair Spray 6 oz,1250,2050,Clubman Pinaud,Hair Spray,true
+110,Johnny B. Quick Dry Hair Spray 6 oz,1825,2950,Johnny B.,Hair Spray,true
+111,Redken Scalp Refresh Hair Tonic 2 oz,575,1500,Redken,Hair Tonic,true
+112,Baxter of California Cooling Hair Tonic 2 oz,1775,2525,Baxter of California,Hair Tonic,true
+113,Nioxin Daily Grooming Hair Tonic 2 oz,1700,2700,Nioxin,Hair Tonic,true
+114,Clubman Pinaud Strengthening Hair Tonic 2 oz,675,1400,Clubman Pinaud,Hair Tonic,true
+115,Johnny B. Classic Hair Tonic 2 oz,1975,2375,Johnny B.,Hair Tonic,true
+116,Proraso Scalp Refresh Hair Tonic 3 oz,750,1800,Proraso,Hair Tonic,true
+117,American Crew Cooling Hair Tonic 3 oz,600,1150,American Crew,Hair Tonic,true
+118,Cantu Daily Grooming Hair Tonic 3 oz,1000,2375,Cantu,Hair Tonic,true
+119,Suavecito Strengthening Hair Tonic 3 oz,1500,2150,Suavecito,Hair Tonic,true
+120,SheaMoisture Classic Hair Tonic 3 oz,900,1500,SheaMoisture,Hair Tonic,true
+121,Proraso Beach Texture Sea Salt Spray 2 oz,1500,2350,Proraso,Sea Salt Spray,true
+122,American Crew Volume Lift Sea Salt Spray 2 oz,1800,2350,American Crew,Sea Salt Spray,true
+123,Cantu Matte Texture Sea Salt Spray 2 oz,500,1775,Cantu,Sea Salt Spray,true
+124,Suavecito Light Hold Sea Salt Spray 2 oz,1400,1975,Suavecito,Sea Salt Spray,true
+125,SheaMoisture Natural Waves Sea Salt Spray 2 oz,500,875,SheaMoisture,Sea Salt Spray,true
+126,Layrite Beach Texture Sea Salt Spray 3 oz,475,1875,Layrite,Sea Salt Spray,true
+127,Murray’s Volume Lift Sea Salt Spray 3 oz,1250,2650,Murray’s,Sea Salt Spray,true
+128,Reuzel Matte Texture Sea Salt Spray 3 oz,825,1650,Reuzel,Sea Salt Spray,true
+129,Paul Mitchell Light Hold Sea Salt Spray 3 oz,550,1775,Paul Mitchell,Sea Salt Spray,true
+130,Uppercut Deluxe Natural Waves Sea Salt Spray 3 oz,1250,2275,Uppercut Deluxe,Sea Salt Spray,true
+131,Layrite Light Hold Styling Cream 2 oz,1375,1725,Layrite,Styling Cream,true
+132,Murray’s Curl Defining Styling Cream 2 oz,1900,3025,Murray’s,Styling Cream,true
+133,Reuzel Smooth Finish Styling Cream 2 oz,625,1225,Reuzel,Styling Cream,true
+134,Paul Mitchell Texture Cream Styling Cream 2 oz,725,1875,Paul Mitchell,Styling Cream,true
+135,Uppercut Deluxe Frizz Control Styling Cream 2 oz,1425,1750,Uppercut Deluxe,Styling Cream,true
+136,Redken Light Hold Styling Cream 3 oz,2075,2475,Redken,Styling Cream,true
+137,Baxter of California Curl Defining Styling Cream 3 oz,1200,2500,Baxter of California,Styling Cream,true
+138,Nioxin Smooth Finish Styling Cream 3 oz,500,1225,Nioxin,Styling Cream,true
+139,Clubman Pinaud Texture Cream Styling Cream 3 oz,1125,1900,Clubman Pinaud,Styling Cream,true
+140,Johnny B. Frizz Control Styling Cream 3 oz,1150,1450,Johnny B.,Styling Cream,true
+141,Redken Daily Clean Beard Wash 8 oz,1250,2275,Redken,Beard Wash,true
+142,Baxter of California Sensitive Skin Beard Wash 8 oz,1050,1450,Baxter of California,Beard Wash,true
+143,Nioxin Cedarwood Beard Wash 12 oz,675,1100,Nioxin,Beard Wash,true
+144,Clubman Pinaud Moisturizing Beard Wash 12 oz,675,1725,Clubman Pinaud,Beard Wash,true
+145,Johnny B. Unscented Beard Wash 16 oz,1100,2450,Johnny B.,Beard Wash,true
+146,Proraso Daily Clean Beard Wash 16 oz,1625,2300,Proraso,Beard Wash,true
+147,American Crew Sensitive Skin Beard Wash 10 oz,525,1425,American Crew,Beard Wash,true
+148,Cantu Cedarwood Beard Wash 10 oz,1550,1900,Cantu,Beard Wash,true
+149,Suavecito Moisturizing Beard Wash 6 oz,2100,2475,Suavecito,Beard Wash,true
+150,SheaMoisture Unscented Beard Wash 6 oz,1250,2275,SheaMoisture,Beard Wash,true
